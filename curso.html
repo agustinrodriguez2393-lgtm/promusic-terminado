@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>ProMusic - Inicio</title>
+    <link rel="icon" type="image/png" href="logo-gato.png">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Montserrat', sans-serif;
+            background-color: #fcf9f5;
+            margin: 0;
+            display: flex;
+            height: 100vh;
+        }
+        sidebar {
+            width: 220px;
+            flex-shrink: 0;
+            background-color: #ffffff;
+            border-right: 1px solid #eaeaea;
+            display: flex;
+            flex-direction: column;
+            padding: 20px;
+        }
+        .logo-area {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            font-weight: 700;
+            font-size: 20px;
+            color: #333;
+            margin-bottom: 30px;
+        }
+        .logo-area img {
+            width: 35px;
+            height: 35px;
+            object-fit: contain;
+        }
+        .menu-link {
+            text-decoration: none;
+            color: #333;
+            padding: 10px 15px;
+            border-radius: 6px;
+            margin-bottom: 5px;
+            font-weight: 600;
+            font-size: 14px;
+        }
+        .menu-link.active, .menu-link:hover {
+            background-color: #f1f3f5;
+            color: #ff7b7b;
+        }
+        .logout-link {
+            margin-top: auto;
+            color: #dc3545;
+        }
+        .main-content {
+            flex-grow: 1;
+            overflow-y: auto;
+            padding: 30px;
+        }
+        .banner {
+            width: 100%;
+            border-radius: 8px;
+            overflow: hidden;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+            margin-bottom: 25px;
+            background-color: #ffffff;
+        }
+        .banner img {
+            width: 100%;
+            height: auto;
+            display: block;
+        }
+        .red-section {
+            background-color: #d94141;
+            color: white;
+            padding: 30px;
+            border-radius: 8px;
+            margin-bottom: 30px;
+        }
+        .red-section h3 {
+            margin-top: 0;
+            font-size: 18px;
+            font-weight: 700;
+            border-bottom: 1px solid rgba(255,255,255,0.3);
+            padding-bottom: 10px;
+        }
+        .red-section p {
+            font-size: 14px;
+            line-height: 1.6;
+            font-weight: 300;
+        }
+        .bottom-image-box {
+            text-align: center;
+            margin-top: 10px;
+            margin-bottom: 20px;
+        }
+        .bottom-image-box img {
+            max-width: 440px;
+            width: 100%;
+            height: auto;
+            border-radius: 16px;
+            display: inline-block;
+        }
+    </style>
+</head>
+<body>
+
+    <sidebar>
+        <div class="logo-area">
+            <img src="logo-gato.png" alt="Logo ProMusic">
+            <span>ProMusic</span>
+        </div>
+        <a href="curso.html" class="menu-link active">Inicio</a>
+        <a href="material.html" class="menu-link">Material</a>
+        <a href="presentacion.html" class="menu-link">Presentación</a>
+        <a href="comunidad.html" class="menu-link">Comunidad</a>
+        <a href="index.html" class="menu-link logout-link">Cerrar Sesión</a>
+    </sidebar>
+
+    <div class="main-content">
+        <!-- Banner superior personalizado -->
+        <div class="banner">
+            <img src="banner-promusic.png" alt="Banner ProMusic">
+        </div>
+
+        <!-- Bloque rojo de descripción -->
+        <div class="red-section">
+            <h3>Descripción general de la clase</h3>
+            <p>La clase es completamente en línea. Se te otorgará un manual digital y una presentación para adentrarte a cómo se llevará el curso.</p>
+            <p>El curso se divide por bloques; en cada bloque se abordan los temas relacionados en uno solo, empezará de lo básico hasta lo más complejo.</p>
+            <p>Una vez terminado el curso se espera que el alumno pueda crear sus propias composiciones musicales, y domine fl studio.</p>
+        </div>
+
+        <!-- Imagen inferior -->
+        <div class="bottom-image-box">
+            <img src="logo-inferior.png" alt="Imagen inferior ProMusic">
+        </div>
+    </div>
+
+</body>
+</html>
